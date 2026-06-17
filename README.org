@@ -4,6 +4,6 @@ Server-Sent Events library with Hunchentoot and Clack backends.
 
 |---------+------------------------------------------------------------|
 | source  | git:https://codeberg.org/fsm/lc-sse.git                   |
-| commit  | 0000000                                                    |
+| commit  | 1af7043                                                    |
 | systems | lc-sse lc-sse/brotli lc-sse/clack lc-sse/core lc-sse/doc lc-sse/doc-ci lc-sse/hunchentoot lc-sse/registry lc-sse/woo|
 |---------+------------------------------------------------------------|
